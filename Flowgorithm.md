@@ -1,6 +1,9 @@
-Go to the page, here : http://www.flowgorithm.org/index.html
+# Go to the page, here : [http://www.flowgorithm.org/index.html](http://www.flowgorithm.org/index.html)
 
 Choose the tab "Downoad", and choose the the file "FLOWGORITHM 3.5.1". You will download in your folder "Telechargement" the .exe which allows you to install Flowgorithm.
+
 At first, you have to extract the files from the Zip Folder.
+
 Thanks to a Right Click on your mouse, you choose "Extract here".
+
 Then, you double click on the .exe.
