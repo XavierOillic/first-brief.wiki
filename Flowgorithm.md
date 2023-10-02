@@ -16,4 +16,4 @@ Once Installed, you can check the Updates in the Help Menu. But you have to do i
 
 ## CONFIGURATION
 
-You can also change the using language, 
+You can also change the using language, with the last icon on the right.
