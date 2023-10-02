@@ -7,3 +7,7 @@ At first, you have to extract the files from the Zip Folder.
 Thanks to a Right Click on your mouse, you choose "**Extract here**".
 
 Then, you double click on the .exe. And Follow the guide installer. You need to agree when it ask you and finish.
+
+
+Once Installed, you can check the Updates in the Help Menu. But you have to do it by yourself.
+You can also change the using language.
