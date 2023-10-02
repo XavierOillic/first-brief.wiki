@@ -1,6 +1,6 @@
 ##  DOWNLOAD & INSTALL
 
-Go to the page, [here !](http://www.flowgorithm.org/index.html)
+Go to the page, [here !](https://insomnia.rest/)
 
 Choose the tab "**Downoad**", and choose the the file "FLOWGORITHM 3.5.1". You will download in your folder "Telechargement" the .exe which allows you to install Flowgorithm.
 
