@@ -1,3 +1,5 @@
+It allow some people to work together on a same project while protectong the old code.
+
 ## DOWNLOAD & INSTALL
 
 You can go at this page [here !](https://git-scm.com/download/win), to download the software, the current version 2.42.0
