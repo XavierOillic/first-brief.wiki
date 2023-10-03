@@ -7,7 +7,7 @@ Double click on the files ".exe". And follow the install guide. You've to agree 
 Finish the install, the software launch.
 
 ## UPDATES
-You can update in the help Menu.
+You can update the verson in the help Menu, and check the current version in the same place.
 
 ## CONFIGURATION
 You can choose the color of your workspace. And other preferences of appearance.
