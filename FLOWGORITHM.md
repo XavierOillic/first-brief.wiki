@@ -1,3 +1,5 @@
+We learn, with somes geometrics shapes, to manipulate variables and algorythm.
+
 ##  DOWNLOAD & INSTALL
 
 Go to the page, [here !](http://www.flowgorithm.org/index.html)
