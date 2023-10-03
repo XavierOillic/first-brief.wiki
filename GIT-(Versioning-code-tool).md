@@ -1,4 +1,4 @@
-It allow some people to work together on a same project while protectong the old code.
+It allow some people to work together on a same project while protecting the old code.
 
 ## DOWNLOAD & INSTALL
 
