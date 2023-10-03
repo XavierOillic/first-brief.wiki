@@ -1,4 +1,4 @@
-We learn, with somes geometrics shapes, to manipulate variables and algorythm.
+We learn and understand, with somes geometrics shapes, to manipulate variables and algorythm.
 
 ##  DOWNLOAD & INSTALL
 
