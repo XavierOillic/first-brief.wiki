@@ -1,6 +1,6 @@
 ## DOWNLOAD & INSTALL
 
-You have to go [here !](https://www.oracle.com/fr/java/) ton download JAVA.
+You have to go [here !](https://www.oracle.com/fr/java/) to download JAVA.
 Click on DOWNLOAD, and choose the **MSI INSTALLER**, in the TAB WINDOWS VERSION.
 
 You will find your files in the Download folder.
