@@ -1,3 +1,5 @@
+This software allow us to manipulate in the same space 3 languages : HTMl, CSS, et JS
+
 ## DONLOAD & INSTALL
 
 Go to the page, [here !](https://code.visualstudio.com/)
