@@ -9,7 +9,8 @@ You choose the second item "package Eclipse IDE for Enterprise Java and Web Deve
 Then, you have to follow the Install Guide. 
 After a certain time, you can launch the software.
 
-## UPDATES
+## VERSION & UPDATES
+You can check the current version in the Help Menu.
 You can check the updates in the Help Menu.
 
 ## CONFIGURATION
