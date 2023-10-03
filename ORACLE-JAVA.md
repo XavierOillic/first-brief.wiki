@@ -9,3 +9,7 @@ Double click on the files _bin, and follow the intructions.
 
 The "Next" button bring us to a HELP PAGE.
 
+## UPDATES
+To check version, open the Command Prompt and type "javac -version".
+It diplay the version.
+
