@@ -1,4 +1,4 @@
-This software allow us to manipulate in the same space 3 languages : HTMl, CSS, et JS
+This software allow us to manipulate in the same space 3 languages : HTML, CSS, et JS.
 
 ## DONLOAD & INSTALL
 
