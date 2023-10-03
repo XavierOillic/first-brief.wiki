@@ -2,18 +2,18 @@
 
 Go to the page, [here !](https://insomnia.rest/)
 
-Choose the tab "**Downoad**", and choose the the file "FLOWGORITHM 3.5.1". You will download in your folder "Telechargement" the .exe which allows you to install Flowgorithm.
+Then, you have to click "Get started for free".
 
-At first, you have to extract the files from the Zip Folder.
+After, click on FREE "Signed up"
 
-Thanks to a Right Click on your mouse, you choose "**Extract here**".
-
-Then, you double click on the .exe. And Follow the guide installer. You need to agree when it ask you and finish.
+You can log in yourself with your GitHub or Google Account. You subscribe.
+Now, you can "Download for Windows".
+In your Download folder, you click on the Insomnia files ton install the software.
 
 ## UPDATES
 
-Once Installed, you can check the Updates in the Help Menu. But you have to do it by yourself.
+There is a button on the right top to upgrade the software, but you have to pay.
 
 ## CONFIGURATION
 
-You can also change the using language, with the last icon on the right.
+You can , if you want, install some Plugins.
