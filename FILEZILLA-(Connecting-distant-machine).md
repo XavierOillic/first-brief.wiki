@@ -1,3 +1,5 @@
+Like Putty, but more visual. And we can upload or download some datas. 
+
 ## DOWNLOAD & INSTALL
 
 Go to this page [here](https://filezilla-project.org/download.php?type=client) to download the Filezilla Client.
