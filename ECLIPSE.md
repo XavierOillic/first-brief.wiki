@@ -1,3 +1,5 @@
+This Software use JAVA as principal language, and build Back End Apply.
+
 ## DOWNLOAD & INSTALL
 
 Go to this page, [here !](https://nodejs.org/fr)
