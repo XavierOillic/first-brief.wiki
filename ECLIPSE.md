@@ -1,4 +1,4 @@
-This Software use JAVA as principal language, and build Back End Apply.
+This Java writen Software use JAVA as principal language, and build Back End Apply. We can add some Plugins whiche allows Eclipse to be multipurpose. 
 
 ## DOWNLOAD & INSTALL
 
