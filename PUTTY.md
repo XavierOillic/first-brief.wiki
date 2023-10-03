@@ -5,6 +5,8 @@ You have to choose the MSI windows version.
 
 ## VERSION & UPDATES
 
-
+To check the current version, you have a "About" button. A popup windows will appear, and you can check the updates on the Putty Website page.
 
 ## CONFIGURATION
+
+Nothing to report.
