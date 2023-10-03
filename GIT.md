@@ -8,6 +8,7 @@ Double click on the .setup to launch the install : follow the guide, and set to 
 ## VERSION & UPDATES
 
 To find the version, type : git version.
+
 To find the updtate, type : git updates.
 
 ## CONFIGURATION
