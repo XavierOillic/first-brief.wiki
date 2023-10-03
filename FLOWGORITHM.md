@@ -10,9 +10,10 @@ Thanks to a Right Click on your mouse, you choose "**Extract here**".
 
 Then, you double click on the .exe. And Follow the guide installer. You need to agree when it ask you and finish.
 
-## UPDATES
+## VERSION & UPDATES
 
 Once Installed, you can check the Updates in the Help Menu. But you have to do it by yourself.
+You can also check the current version in the Help Menu.
 
 ## CONFIGURATION
 
