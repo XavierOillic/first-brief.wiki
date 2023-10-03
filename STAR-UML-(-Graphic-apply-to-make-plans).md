@@ -1,3 +1,5 @@
+We make generals plans of the final apply, to show to the client for example.
+
 ## DOWNLOAD & INSTALL
 
 Click [Here !](https://staruml.io/) to access at the STAR UML page to download the software.
