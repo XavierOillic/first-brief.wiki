@@ -3,12 +3,12 @@
 You can go at this page [here !](https://git-scm.com/download/win), to download the software, the current version 2.42.0
 Click to download for Windows, you will found your file .setup in the download folder.
 
-Double click on the .setup to launch the install : choose your language, agree the terms, and follow the guide.
-You can create a shortcut on your desk and finish.
+Double click on the .setup to launch the install : follow the guide, and set to default all the questions
 
 ## VERSION & UPDATES
 
-You can find the current version n the Help Menu, and check for update in the same place.
+To find the version, type : git version.
+To find the updtate, type : git updates.
 
 ## CONFIGURATION
-In the Properties Menu, in File, you can modify some preferences. 
+Nothing to report.
