@@ -1,3 +1,5 @@
+Allow us to connect our machine to a distant machine 
+
 ## DOWNLOAD & INSTALL
 
 Go to this adress, [here](https://www.putty.org/) to download the software.
